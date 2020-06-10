@@ -7,7 +7,7 @@ Class Id: 40,
 Student Id: 16299783to 
 # **Basics Of Python**
 ### **Overview:**
-The objective of the ICP 1 are installation of Pycharm IDE and Anaconda, making familiar with basic python programming concepts.
+The objective of the ICP 1 is to install Pycharm IDE and Anaconda, making familiar with basic python programming concepts.
 
 ### **Software Requirements:**
 * Pycharm
@@ -15,7 +15,7 @@ The objective of the ICP 1 are installation of Pycharm IDE and Anaconda, making 
 * GitHub
 
 ### **Description:**
-In this ICP, initially setup the environment by installing PyCharm and Anaconda. Then created project in pychrm and created python file to write the code for the given ICP tasks and run the python files for the output. Next create a repository in GitHub and commit/push the code from local repository to the remote repository by using GitBash.
+In this ICP, initially setup the environment by installing PyCharm and Anaconda. Then created project in pycharm and created python file to write the code for the given ICP tasks and run the python files for the output. Next create a repository in GitHub and commit/push the code from local repository to the remote repository by using GitBash.
 
 ### **Task 1:**
 **_State differences between Python 2 and Python 3 version._**
