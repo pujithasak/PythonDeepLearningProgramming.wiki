@@ -4,7 +4,7 @@
 Pujitha Sakhavarapu,
 
 Class Id: 40,
-Student Id: 16299783to 
+Student Id: 16299783
 # **Basics Of Python**
 ### **Overview:**
 The objective of the ICP 1 is to install Pycharm IDE and Anaconda, making familiar with basic python programming concepts.
@@ -77,7 +77,7 @@ _Take two numbers from user and perform arithmetic operations on them._
 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_1/Documentation/Question3_Output.PNG]]
 
-YouTube Video link:
+### **YouTube Video link:**
 
 [https://youtu.be/hz-rLBXZn3k](https://youtu.be/hz-rLBXZn3k)
 
