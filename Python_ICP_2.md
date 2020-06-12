@@ -23,7 +23,7 @@ The objective is to understand basics of Loops, List, Tuples, Functions in pytho
 **Implementation:**
 * Initially, two lists are taken, and number of students value is taken from user as an input.
 * Each student weight in Lbs is taken as input from user and appended the values to the lbs list.
-* Then by using comprehensive loop each value in lbs list is converted into kilograms and inserted into kgs list
+* Then by using comprehensive loop each value in lbs list is converted into kilograms and inserted into kgs list.
 Comprehensive loop is more efficient since it uses all the declaration, variable and iteration in the loop. 
 
 **Code:**
@@ -82,5 +82,4 @@ Comprehensive loop is more efficient since it uses all the declaration, variable
 
 
 ### **YouTube Video link:**
-
-[https://youtu.be/mGoCASjebrw)
+[Click Here ](https://youtu.be/mGoCASjebrw) for video
