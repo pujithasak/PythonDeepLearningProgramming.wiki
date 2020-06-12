@@ -5,7 +5,7 @@ Pujitha Sakhavarapu,
 
 Class Id: 40,
 Student Id: 16299783
-# **Loops, List, Tuples, Functions in python**
+# **Loops, List, Tuples, Functions in Python**
 ### **Overview:**
 The objective is to understand basics of Loops, List, Tuples, Functions in python and implementation of Tuples, Lists, Functions, Dictionary and  Various kinds of Loops: definite and indefinite loops, using files in loops, Nested Loops and so on.
 
