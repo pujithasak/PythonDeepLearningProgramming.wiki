@@ -24,6 +24,8 @@ The main objective of this ICP is to implement Classification algorithms, Scikit
 
 **Code:**
 
+[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_4/Source/Question1.py) for source code.
+
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_4/Documentation/Q1.JPG]]
 
 **Output:**
@@ -45,6 +47,8 @@ The above results show that the female ratio of survival is high compared to mal
 
 **Code:**
 
+[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_4/Source/Question2.py) for source code.
+
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_4/Documentation/q2.JPG]]
 
 **Output:**
@@ -62,17 +66,19 @@ The above results show that the female ratio of survival is high compared to mal
 
 **Code:**
 
+[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_4/Source/Question3.py) for source code.
+
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_4/Documentation/q3.JPG]]
 
 **Output:**
 
-[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_4/Documentation/q3op.JPG
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_4/Documentation/q3op.JPG]]
 
 
 **Conclusion:**
-For this problem with this dataset, Naive Bayes worked more better than SVM's based the accuracy results og both the mosels 
+For this problem with this dataset, Naive Bayes worked more better than SVM's based the accuracy results of both the mosels. Naive Bayes model is more applicable for this kind of data sets.
 
 
 ### **YouTube Video link:**
 
-[https://youtu.be/hz-rLBXZn3k](https://youtu.be/hz-rLBXZn3k)
+[Click Here ](https://youtu.be/sKwG8fWpd1Y) for video.
