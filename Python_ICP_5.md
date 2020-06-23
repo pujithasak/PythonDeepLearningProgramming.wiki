@@ -84,6 +84,6 @@ The part of the code z = np.abs(stats.zscore(t)), modified = t[(z < 2).all(axis=
 
 **Output:**
 
-[[]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q2O3.JPG]]
 
 [Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q2O3.JPG) for source code.
