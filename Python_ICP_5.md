@@ -65,15 +65,15 @@ The part of the code z = np.abs(stats.zscore(t)), modified = t[(z < 2).all(axis=
 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q2C2.JPG]]
 
-**Output:**
-
-[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q2O2.JPG]]
-
 * If any null values are found, the following code deletes the following data.
 
 **Code:**
 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q2C3.JPG]]
+
+**Output:**
+
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q2O2.JPG]]
 
 * Now after handling the null values, fitting the regression model,using the following code.It uses the test_train_split function for splitting the data and then fitting the model.
 *The scores are calculated using the following code.
