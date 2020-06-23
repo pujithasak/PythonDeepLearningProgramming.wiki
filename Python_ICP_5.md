@@ -23,25 +23,26 @@ The main objective of this ICP is to learn and implementation of Regression tech
 
 **Code:**
 
-[[]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q1C1.JPG]]
 
 **Output:**
 
-[[]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q1O1.JPG]]
 
-* From the plot it is clear that the plot has anamoly data after 1000 and below 200. So, these data has to be eliminated and then plotted. The code is as shown below.
+* Anamoly are removed by using zscore. So, these data has to be eliminated and then plotted. The code is as shown below.
 
 **Code:**
 
-[[]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q1C2.JPG]]
 
-The part of the code train.GarageArea < 200 and train.GarageArea >1000 chooses those data and filters them. And the result is as follows.
+The part of the code z = np.abs(stats.zscore(t)), modified = t[(z < 2).all(axis=1)] Chooses those data and filters them And the result is as follows.
 
 **Output:**
 
-[[]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q1O2.JPG]]
 
-[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_4/Source/Question3.py) for source code.
+
+[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Source/Question1.py) for source code.
 
 ### **Task 2:**
 **_Create Multiple Regression for the “wine quality” datasets. In this data set “quality” is the target label.Evaluate the model using RMSE and R2 score._**
@@ -52,42 +53,37 @@ The part of the code train.GarageArea < 200 and train.GarageArea >1000 chooses t
 
 **Code:**
 
-[[]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q2C1.JPG]]
 
 **Output:**
 
-[[]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q2O1.JPG]]
 
 * Then to find the top 3 most correlated features to the target label(quality). Below part of code deals with the numeric data and the .corr() function correlates the data with the target variable and it prints the top 3 variables.
 
 **Code:**
 
-[[]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q2C2.JPG]]
 
 **Output:**
 
-[[]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q2O2.JPG]]
 
 * If any null values are found, the following code deletes the following data.
 
 **Code:**
 
-[[]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q2C3.JPG]]
 
 * Now after handling the null values, fitting the regression model,using the following code.It uses the test_train_split function for splitting the data and then fitting the model.
 *The scores are calculated using the following code.
 
 **Code:**
 
-[[]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q2C4.JPG]]
 
 **Output:**
 
 [[]]
 
-[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_4/Source/Question3.py) for source code.
-
-
-### **YouTube Video link:**
-
-[Click Here ](https://youtu.be/sKwG8fWpd1Y) for video.
+[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_5/Documentation/Q2O3.JPG) for source code.
