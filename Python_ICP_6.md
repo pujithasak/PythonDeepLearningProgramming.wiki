@@ -112,4 +112,4 @@ For this problem with this dataset, we got highest score when k-means algorithm 
 
 ### **YouTube Video link:**
 
-[Click Here ](https://youtu.be/sKwG8fWpd1Y) for video.
+[Click Here ](https://youtu.be/p8GJBzXzSAk) for video.
