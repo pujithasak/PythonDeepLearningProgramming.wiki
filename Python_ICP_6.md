@@ -43,6 +43,11 @@ The main objective of this ICP is to on learn and implementation of clustering t
 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_6/Documentation/c3.JPG]]
 
+**Output:**
+
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_6/Documentation/o3.JPG]]
+
+
 **_Applying scaling to the dataset and calculating silhouette score_**
 
 **Code:**
