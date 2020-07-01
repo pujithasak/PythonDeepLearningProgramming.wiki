@@ -44,6 +44,7 @@ The main objective of this ICP is to learn and implementation of text processing
 * Then parsed the contents of the wiki page to html using Beautiful Soup Package. 
 * Here the class - mw-parser-output is the content of the google wikipedia page. 
 * Then saved the output in input.txt file.
+
 **Code:**
 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Python_Programming/Python_ICP_7/Documentation/q2c.JPG]]
