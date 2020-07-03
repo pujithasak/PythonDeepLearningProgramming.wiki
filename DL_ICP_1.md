@@ -45,7 +45,6 @@ The main objective of this ICP is about introduction to Deep Learning programmin
 * Compile the classifier to define the loss function, the optimizer and the metrics.
 * Fit the data into model using the classifier
 * Get the summary and Evaluate the model by applying summary() and evaluate()
-* Loss score is 0.14 and accuracy is 0.95
 
 **Code:**
 
@@ -68,7 +67,6 @@ The main objective of this ICP is about introduction to Deep Learning programmin
 * Compile the classifier to define the loss function, the optimizer and the metrics.
 * Fit the data into model using the classifier
 * Get the summary and Evaluate the model by applying summary() and evaluate()
-* Got loss score is 0.13 and accuracy is 0.96
 
 **Code:**
 
