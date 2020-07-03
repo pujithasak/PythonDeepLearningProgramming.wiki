@@ -20,7 +20,7 @@ The main objective of this ICP is about introduction to Deep Learning programmin
 **Implementation:**
 * In the given source code, added one more dense layer with input argument 60.
 * There is a increase in mapping parameters value to 1260.
-* Loss score is 0.54 and accuracy is 0.73
+* Loss score is 0.56 and accuracy is 0.73
 
 **Code:**
 
