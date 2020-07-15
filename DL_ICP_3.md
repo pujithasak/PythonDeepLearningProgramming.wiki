@@ -24,7 +24,7 @@ The 3 mistakes in the code given are:
 
 **Code:**
 
-[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/tree/master/Deep_Learning/DL_ICP2/Source) for source code.
+[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Source/DL_Icp3.ipynb) for source code.
 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP2/Documentaion/c1.JPG]]
 
@@ -43,7 +43,7 @@ The 3 mistakes in the code given are:
 
 **Code:**
 
-[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/tree/master/Deep_Learning/DL_ICP2/Source) for source code.
+[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Source/DL_Icp3.ipynb) for source code.
 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP2/Documentaion/c2.JPG]]
 
@@ -57,7 +57,7 @@ The 3 mistakes in the code given are:
 
 **Code:**
 
-[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/tree/master/Deep_Learning/DL_ICP2/Source) for source code.
+[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Source/DL_Icp3.ipynb) for source code.
 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP2/Documentaion/c3.JPG]]
 
@@ -73,7 +73,7 @@ The 3 mistakes in the code given are:
 
 **Code:**
 
-[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/tree/master/Deep_Learning/DL_ICP2/Source) for source code.
+[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Source/DL_Icp3.ipynb) for source code.
 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP2/Documentaion/c4.JPG]]
 
