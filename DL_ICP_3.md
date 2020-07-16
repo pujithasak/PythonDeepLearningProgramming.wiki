@@ -26,9 +26,9 @@ The 3 mistakes in the code given are:
 
 [Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Source/DL_Icp3.ipynb) for source code.
 
-[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Documentaion/c1.JPG]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Documentation/c1.JPG]]
 
-[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Documentaion/c2.JPG]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Documentation/c2.JPG]]
 
 ### **Task 2:**
 **_Add embedding layer to the model, did you experience any improvement?_**
@@ -45,9 +45,9 @@ The 3 mistakes in the code given are:
 
 [Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Source/DL_Icp3.ipynb) for source code.
 
-[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Documentaion/c3.JPG]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Documentation/c3.JPG]]
 
-[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Documentaion/c4.JPG]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Documentation/c4.JPG]]
 
 ### **Task 3:**
 **_Apply the code on 20_newsgroup data set we worked in the previous classes_**
@@ -59,7 +59,7 @@ The 3 mistakes in the code given are:
 
 [Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Source/DL_Icp3.ipynb) for source code.
 
-[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Documentaion/c5.JPG]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Documentation/c5.JPG]]
 
 
 
@@ -74,7 +74,7 @@ The 3 mistakes in the code given are:
 
 [Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Source/DL_Icp3.ipynb) for source code.
 
-[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Documentaion/c6.JPG]]
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP3/Documentation/c6.JPG]]
 
 
 ### **YouTube Video link:**
