@@ -5,7 +5,7 @@ Pujitha Sakhavarapu,
 
 Class Id: 40,
 Student Id: 16299783
-# **Image Classification with CNN **
+# **Image Classification with CNN**
 ### **Overview:**
 The main objective of this ICP is to understand image Classification with CNN by Training the and Evaluating the model.
 ### **Software Requirements:**
