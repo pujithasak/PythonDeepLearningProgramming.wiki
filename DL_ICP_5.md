@@ -5,7 +5,7 @@ Pujitha Sakhavarapu,
 
 Class Id: 40,
 Student Id: 16299783
-# **Image Classification with CNN**
+# **Types in ANNs and Recurrent Neural Network**
 ### **Overview:**
 The main objective of this ICP is to understand and implementation of ANNs and Recurrent Neural Network.
 ### **Software Requirements:**
