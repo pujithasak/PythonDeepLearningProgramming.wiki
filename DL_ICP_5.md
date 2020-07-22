@@ -57,17 +57,6 @@ Followed same steps of question 1. Used spam data set to create data frame. Remo
 
 [Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP5/Source/DL_ICP_5_3.ipynb) for source code.
 
-[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP4/Documentation/c3.JPG]]
-
-
-### **Task 4:**
-**_Bonus: Visualize Loss and Accuracy_**
-
-**Implementation:**
-Get the history object by passing the train and test object to model.fit() Take accuracy and value_accuracy and plotted the graph. For loss, take loss and loss values using the history object from given code to plot object. Plotted graph for both loss and accuracy.
-
-**Code:**
-
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP5/Documentation/c3_1.JPG]]
 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP5/Documentation/c3_2.JPG]]
@@ -75,5 +64,15 @@ Get the history object by passing the train and test object to model.fit() Take 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP5/Documentation/c3_3.JPG]]
 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP5/Documentation/c3_4.JPG]]
+
+### **Task 4:**
+**_Bonus: Visualize Loss and Accuracy_**
+
+**Implementation:**
+Get the history object by passing the train and test object to model.fit() Take accuracy and value_accuracy and plotted the graph. For loss, take loss and loss values using the history object from given code to plot object. Plotted graph for both loss and accuracy.
+
+**Output:**
+
+[[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP5/Documentation/b1.JPG]]
 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP5/Documentation/c3_5.JPG]]
