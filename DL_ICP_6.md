@@ -22,7 +22,7 @@ Import the required libraries. Create the encoding model. Add one more hidden la
 
 **Code:**
 
-[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP5/Source/DL_ICP_5_1.ipynb) for source code.
+[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP6/Source) for source code.
 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP6/Documentation/c1.JPG]]
 
@@ -36,7 +36,7 @@ Used task 1 code and added noise factor 0.5 to the train and test data. Create t
 
 **Code:**
 
-[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP5/Source/DL_ICP_5_2.ipynb) for source code.
+[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP6/Source) for source code.
 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP6/Documentation/c2.JPG]]
 
@@ -49,7 +49,7 @@ Plotted the loss and accuracy plots for both task 1 and 2. Get the history objec
 
 **Code:**
 
-[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP5/Source/DL_ICP_5_3.ipynb) for source code.
+[Click Here ](https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP6/Source) for source code.
 
 [[https://github.com/pujithasak/PythonDeepLearningProgramming/blob/master/Deep_Learning/DL_ICP6/Documentation/c3.JPG]]
 
